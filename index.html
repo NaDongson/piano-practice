@@ -756,8 +756,8 @@ function buildPiano(){
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'key black';
-    b.style.left = ((prevWhite + 1) * ww - ww * 0.33) + '%';
-    b.style.width = (ww * 0.66) + '%';
+    b.style.left = ((prevWhite + 1) * ww - ww * 0.29) + '%';
+    b.style.width = (ww * 0.58) + '%';
     b.setAttribute('aria-label', sciName(m));
     b.dataset.midi = m;
     bindKey(b, m);
